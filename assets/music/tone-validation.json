@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "unchanged_score_steps": 640,
+  "pitched_waveforms": "triangle only",
+  "preview_seconds": 76.8,
+  "previous_23_to_31_seconds_high_band_fraction": 0.014034784590826395,
+  "new_23_to_31_seconds_high_band_fraction": 0.00013559120345568037,
+  "preview_scope": "Approximate renderer, not hardware; spectral fraction above 3 kHz is a technical check, not subjective listening validation."
+}

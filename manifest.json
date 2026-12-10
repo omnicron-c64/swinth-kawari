@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "target": "Kawari 1.20 with 6502 coprocessor",
+  "effects": [
+    "SWINTH CLASSIC",
+    "RADIAL WEAVE",
+    "SPINNING CUBES",
+    "DOUBLE HELIX",
+    "VORTEX TUNNEL",
+    "LISSAJOUS KNOT"
+  ],
+  "antialiasing_default": true,
+  "drawing_region": {
+    "x": 0,
+    "y": 4,
+    "width": 320,
+    "height": 196
+  },
+  "ui": "Unexpanded monochrome hires sprites in upper/lower borders",
+  "original_sha256": "76d622e6070fa0d01c32e125d183f3411d9e165621aeff3a3aaed11853e496fb",
+  "music_original_range": [
+    "$1378",
+    "$50b7"
+  ],
+  "music_runtime_range": [
+    "$9000",
+    "$cd3f"
+  ],
+  "music_patches": {
+    "$90af": "JMP $02ee: omit old IRQ installation"
+  },
+  "music_selections": [
+    145,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "cp_size": 1298,
+  "data_end": 23673,
+  "outputs": {
+    "swinth-kawari.prg": {
+      "bytes": 50497,
+      "sha256": "dcf24c80f9310a44e4ee6e0568ac4483e837a9db73b78bd729c90a89e0972614"
+    },
+    "swinth-kawari.d64": {
+      "bytes": 174848,
+      "sha256": "f8a057a118ee0205909c055166115284f616e5945bb6bc6c632627d216ca9fa3"
+    },
+    "swinth-kawari.crt": {
+      "bytes": 65728,
+      "sha256": "56e21b282a7a80d1e0f5f60e09dc43a03400f71be6ccd4e3af6b0d2101dbff40"
+    }
+  }
+}

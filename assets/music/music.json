@@ -1,0 +1,73 @@
+{
+  "title": "Luminous Ascent",
+  "original_composition": true,
+  "key": "E minor, rising to G major",
+  "bpm": 125.0,
+  "bars": 40,
+  "intro_bars": 8,
+  "loop_bars": 32,
+  "steps_per_bar": 16,
+  "logical_hz": 50,
+  "ticks_per_step": 6,
+  "first_pass_ticks": 3840,
+  "first_pass_seconds": 76.8,
+  "loop_ticks": 3072,
+  "loop_seconds": 61.44,
+  "voices": 3,
+  "variants": {
+    "pal": {
+      "clock": 985248,
+      "load": 4096,
+      "init": 4096,
+      "play": 4274,
+      "bytes": 2376,
+      "end_exclusive": 6472,
+      "runs": [
+        {
+          "chip": "8580",
+          "ticks": 6913,
+          "worst_tick_cycles": 1526
+        },
+        {
+          "chip": "6581",
+          "ticks": 6913,
+          "worst_tick_cycles": 1526
+        },
+        {
+          "chip": "detection fallback",
+          "ticks": 6913,
+          "worst_tick_cycles": 1526
+        }
+      ]
+    },
+    "ntsc": {
+      "clock": 1022727,
+      "load": 4096,
+      "init": 4096,
+      "play": 4274,
+      "bytes": 2376,
+      "end_exclusive": 6472,
+      "runs": [
+        {
+          "chip": "8580",
+          "ticks": 6913,
+          "worst_tick_cycles": 1526
+        },
+        {
+          "chip": "6581",
+          "ticks": 6913,
+          "worst_tick_cycles": 1526
+        },
+        {
+          "chip": "detection fallback",
+          "ticks": 6913,
+          "worst_tick_cycles": 1526
+        }
+      ]
+    }
+  },
+  "validation": "Every SID voice register and filter/volume state matched the independent Christmas Reference on every tick for two loops, for 8580, 6581 and detection fallback, in each clock variant.",
+  "executable_audition_emulator_tested": false,
+  "hardware_tested": false,
+  "preview": "Approximate oscillator/envelope rendering of PAL 8580 register snapshots; not a SID emulation."
+}
