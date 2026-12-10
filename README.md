@@ -22,6 +22,9 @@ at normal C64 CPU speed. Download the release zip and use any of:
 | `light-fantastic-intro.d64` | `LOAD"LIGHT FANTASTIC",8,1` then `RUN`. |
 | `light-fantastic-intro.prg` | Load with a PRG loader, or `LOAD"LIGHT FANTASTIC",8,1` and `RUN`. |
 
+The intro's music is also in the release as `luminous-ascent.sid` (PSID,
+PAL) for any SID player.
+
 The intro repeats until SPACE is pressed and released, then unpacks and starts
 the visualizer. Both RGB and Y/C palettes are programmed; nothing is saved to
 EEPROM or flash, and `RUN/STOP` restores the palette that was set before the
