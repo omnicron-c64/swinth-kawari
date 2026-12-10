@@ -141,9 +141,11 @@ its data directory (ROMs); defaults are `x64sc` on the PATH and
 - **Intro:** executed in a py65/Kawari model in PAL and NTSC, including
   the VRAM unpacker, animation, SPACE handling, palette restore and handoff;
   the unpacked v1.0 matched its release byte for byte, and the cartridge boot
-  was run too. See [INTRO.md](INTRO.md) for details and limits.
-- **Not yet done:** full Kawari VICE and hardware runs of the intro build;
-  PAL and Y/C hardware checks.
+  was run too. The intro PRG was also checked on a Turbo Chameleon 64 with an
+  NTSC C64 on RGB output: the title animates, the music plays and SPACE
+  starts v1.0. See [INTRO.md](INTRO.md) for details and limits.
+- **Not yet done:** full Kawari VICE runs of the intro build; PAL and Y/C
+  hardware checks.
 
 ## Repository layout
 

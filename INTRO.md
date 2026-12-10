@@ -113,5 +113,9 @@ write inside the raster rows it affects.
 
 These are CPU/register and scanout-model checks. The model treats raster 51
 as the first picture line and does not reproduce every bus, contention or SID
-detail. **Full Kawari VICE and hardware runs of the intro build are still
-outstanding.**
+detail.
+
+On hardware, the intro PRG was checked on a Turbo Chameleon 64 (Kawari core)
+with an NTSC C64 on RGB output: the title animates, the music plays, and SPACE
+hands off to the v1.0 visualizer. **Full Kawari VICE runs of the intro, and
+PAL and Y/C hardware checks, are still outstanding.**
